@@ -68,15 +68,6 @@ I'm a 1st-year Software Engineering student interested in building reliable soft
     <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DREITOTI&layout=compact">
   </picture>
 </p>
-
-
-
-
-
-
-
-
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DREITOTI/DREITOTI/output/github-snake-dark.svg">
